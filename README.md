@@ -43,6 +43,10 @@ LinkedIn · Facebook · Instagram · Pinterest · Reddit
 
 Social media marketing · Social media management · Content marketing · LinkedIn marketing · Instagram marketing · Pinterest marketing · SEO content writing · Canva design
 
+## Available worldwide
+
+I offer social media management, content marketing, Canva creatives and SEO content writing for brands in the **United Kingdom, United States, Germany, Australia** and worldwide, as a remote freelancer or in-house social media marketing specialist.
+
 ---
 
 By **Sabaiqa Nazar** · [GitHub](https://github.com/SabaiqaNazar) · [LinkedIn](https://www.linkedin.com/in/sabaiqa-nazar/)
